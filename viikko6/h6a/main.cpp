@@ -3,9 +3,9 @@
 
 int main()
 {
-    MyClass myObject;
+    MyClass object;
 
-    myObject.raiseMySignal();
+    object.raiseMySignal();
 
     return 0;
 }

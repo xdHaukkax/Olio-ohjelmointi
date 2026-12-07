@@ -2,8 +2,9 @@
 #include "myclass.h"
 
 MyClass::MyClass(QObject *parent) : QObject(parent) {
-    // Uusi connect-syntaksi
-    connect(this, &MyClass::mySignal, this, &MyClass::mySlot);
+
+    connect(this, &MyClass::mySignal,
+            this, &MyClass::mySlot);
 }
 
 void MyClass::raiseMySignal()
