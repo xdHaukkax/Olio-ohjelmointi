@@ -81,8 +81,9 @@ classDiagram
 The program can be tested by selecting Oslo (option 2).
 
 ## Screenshot
+Example output when Oslo is selected:
 
-`(oslo.png)`
+![Oslo example](oslo.png)
 
 ## How to Run
 
